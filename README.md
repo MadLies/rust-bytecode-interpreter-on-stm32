@@ -1,4 +1,4 @@
-# Embedded Rust: LED matrix driver and a no_std virtual machine on STM32
+# Rust bytecode interpreter running on STM32 (with an LED-matrix display firmware)
 
 This repository has two Rust crates.
 
